@@ -2,8 +2,6 @@
 
 An interactive Power BI dashboard that turns raw Adidas US retail sales records into a clear view of sales, profit, products, regions and sales channels.
 
-![Dashboard preview](images/dashboard.png)
-
 ---
 
 ## 1. Problem Statement
@@ -154,6 +152,3 @@ adidas-sales-powerbi/
 ## Author
 
 **Mohamed**, Junior Data Analyst
-
-- LinkedIn: `<your-link>`
-- GitHub: `<your-link>`
